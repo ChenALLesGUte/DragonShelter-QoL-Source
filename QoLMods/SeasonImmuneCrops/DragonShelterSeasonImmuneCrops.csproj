@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>DragonShelterSeasonImmuneCrops</AssemblyName>
+    <RootNamespace>DragonShelterSeasonImmuneCrops</RootNamespace>
+    <Version>1.5.1</Version>
+  </PropertyGroup>
+</Project>

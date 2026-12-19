@@ -1,0 +1,48 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>DragonShelterDragonNeedsV4</AssemblyName>
+    <RootNamespace>DragonShelterDragonNeedsV3</RootNamespace>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputPath>bin\</OutputPath>
+    <DebugType>none</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="0Harmony">
+      <HintPath>..\Dragon Shelter\BepInEx\core\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="BepInEx">
+      <HintPath>..\Dragon Shelter\BepInEx\core\BepInEx.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>..\Dragon Shelter\Dragon Shelter_Data\Managed\Assembly-CSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="GenericServices">
+      <HintPath>..\Dragon Shelter\Dragon Shelter_Data\Managed\GenericServices.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Entities">
+      <HintPath>..\Dragon Shelter\Dragon Shelter_Data\Managed\Entities.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Persistance">
+      <HintPath>..\Dragon Shelter\Dragon Shelter_Data\Managed\Persistance.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine">
+      <HintPath>..\Dragon Shelter\Dragon Shelter_Data\Managed\UnityEngine.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>..\Dragon Shelter\Dragon Shelter_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

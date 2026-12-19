@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>DragonShelterFishingBonus</AssemblyName>
+    <RootNamespace>DragonShelterFishingBonus</RootNamespace>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+</Project>
