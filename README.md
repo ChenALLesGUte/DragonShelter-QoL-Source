@@ -9,14 +9,13 @@ These are the same projects used to build the DLLs uploaded to Nexus Mods.
 
 | Mod | Page |
 | --- | --- |
-| Auto Water | https://www.nexusmods.com/dragonshelter/mods/5 |
 | Fishing Bonus | https://www.nexusmods.com/dragonshelter/mods/6 |
 | Season Immune Crops | https://www.nexusmods.com/dragonshelter/mods/7 |
 | Dragon Needs V4 | https://www.nexusmods.com/dragonshelter/mods/8 |
 
 ## What is in this repo
 
-- `QoLMods/` — Auto Water, Fishing Bonus, Season Immune Crops
+- `QoLMods/` — Fishing Bonus, Season Immune Crops
 - `DragonNeedsFix/` — Dragon Needs V4 (`DragonShelterDragonNeedsV4.dll`)
 
 Source only. No game assemblies, no BepInEx binaries, and no built plugin DLLs are included.
@@ -35,7 +34,6 @@ Source only. No game assemblies, no BepInEx binaries, and no built plugin DLLs a
 From a Developer Command Prompt / PowerShell with MSBuild on `PATH`:
 
 ```bat
-msbuild QoLMods\AutoWater\DragonShelterAutoWater.csproj /p:Configuration=Release
 msbuild QoLMods\FishingBonus\DragonShelterFishingBonus.csproj /p:Configuration=Release
 msbuild QoLMods\SeasonImmuneCrops\DragonShelterSeasonImmuneCrops.csproj /p:Configuration=Release
 msbuild DragonNeedsFix\DragonNeedsFix.csproj /p:Configuration=Release
